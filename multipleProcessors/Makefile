@@ -5,7 +5,7 @@ CC = gcc
 CFLAGS = -O3 -fopenmp -mavx -Wall
 
 # Nome do arquivo executável final
-TARGET = dgemm_exec
+TARGET = dgemm_openmp
 
 # Nome do seu arquivo fonte em C (altere se o seu tiver outro nome)
 SRC = dgemm_fase6.c
