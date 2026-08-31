@@ -43,5 +43,3 @@ export OMP_PROC_BIND=false
 unset OMP_NUM_THREADS OMP_PROC_BIND OMP_PLACES
 
 ```
-## O que anotar?
-Overhead em Matrizes Pequenas ($N = 64$): Observe como utilizar 8 threads pode ser mais lento do que 1 thread. O tempo gasto pelo SO para criar e sincronizar as threads supera o tempo do cálculo aritmético.Speedup em Matrizes Grandes ($N = 2048$): O alto volume de cálculos compensa o custo inicial do OpenMP, gerando grande redução de tempo e ganho em GFLOPS.Efeito do Binding: Compare os tempos de $N=2048$ entre resultados_com_binding.csv e resultados_sem_binding.csv. Deixar o escalonador do SO livre costuma vencer o travamento devido à prevenção do superaquecimento dos núcleos (Thermal Throttling).
