@@ -1,6 +1,6 @@
 # Fase 6: Multiprocessamento com OpenMP (DGEMM)
 
-Este diretório contém a implementação e os testes da Fase 6 do projeto de Arquitetura de Computadores. O objetivo desta etapa é aplicar o paralelismo em nível de *thread* ao algoritmo de multiplicação de matrizes (DGEMM) utilizando a API OpenMP.
+Primeiramente, este diretório contém a implementação e os testes da Fase 6 do projeto de Arquitetura de Computadores. O objetivo desta etapa é aplicar o paralelismo em nível de *thread* ao algoritmo de multiplicação de matrizes (DGEMM) utilizando a API OpenMP.
 
 A paralelização foi focada no laço de repetição mais externo, utilizando a diretiva `#pragma omp parallel for schedule(static)` para distribuir a carga de trabalho de forma equilibrada entre os múltiplos núcleos físicos do processador.
 
