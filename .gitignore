@@ -1,0 +1,40 @@
+# Arquivos compilados e objetos
+*.o
+*.obj
+*.out
+*.exe
+*.app
+*.i
+
+# Bibliotecas (estáticas e dinâmicas)
+*.lib
+*.a
+*.la
+*.lo
+*.dll
+*.so
+*.dylib
+
+# Arquivos de depuração e core dumps
+*.dSYM/
+*.suo
+*.pdb
+*.idb
+core
+vgcore.*
+
+# Configurações locais de IDEs e Editores (VS Code, IntelliJ, etc)
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos gerados pelo Sistema Operacional (Windows / Linux / macOS)
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
