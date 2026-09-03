@@ -1,0 +1,7 @@
+matriz 32 x 32: 0.012 ms
+matriz 64 x 64: 0.192 ms
+matriz 128 x 128: 4.226 ms
+matriz 256 x 256: 37.718 ms
+matriz 512 x 512: 362.797 ms
+matriz 1024 x 1024: 4.428 s
+matriz 2048 x 2048: 49.620 s
