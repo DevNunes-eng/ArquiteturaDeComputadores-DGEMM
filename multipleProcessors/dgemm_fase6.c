@@ -31,8 +31,8 @@ void dgemm(int n, double* A, double* B, double* C) {
 }
 
 int main() {
-    int tamanhos[] = {64, 256, 512, 1024, 2048, 4096, 8192}; 
-    int num_tamanhos = 7;
+    int tamanhos[] = {32, 64, 128, 256, 512, 1024, 2048, 4096, 8192}; 
+    int num_tamanhos = 9;
     int threads_teste[] = {1, 2, 4, 8}; 
     int num_cenarios_threads = 4;
 
