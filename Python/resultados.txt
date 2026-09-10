@@ -4,3 +4,6 @@ matriz 128 x 128: 91.409 ms
 matriz 256 x 256: 758.117 ms
 matriz 512 x 512: 6.569 s
 matriz 1024 x 1024: 57.005 s
+matriz 2048 x 2048: 8 min 33.324 s
+matriz 4096 x 4096: 1 h 10 min 56.928 s
+matriz 8192 x 8192: 9 h 31 min 40.800 s
