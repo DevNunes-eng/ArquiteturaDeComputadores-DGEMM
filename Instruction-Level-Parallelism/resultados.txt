@@ -1,0 +1,59 @@
+UNROLL=1
+
+Matriz 32 x 32 - 0.010 ms | GFLOPS = 6.687
+Matriz 64 x 64 - 0.060 ms | GFLOPS = 8.753
+Matriz 128 x 128 - 0.732 ms | GFLOPS = 5.732
+Matriz 256 x 256 - 7.274 ms | GFLOPS = 4.613
+Matriz 512 x 512 - 86.388 ms | GFLOPS = 4.613
+Matriz 1024 x 1024 - 994.363 ms | GFLOPS = 2.160
+Matriz 2048 x 2048 - 10.927 s | GFLOPS = 1.572
+Matriz 4096 x 4096 - 1 min 4.917 s | GFLOPS = 1.448
+Matriz 8192 x 8192 - 9 min 46.728 s | GFLOPS = 1.874
+
+UNROLL=2
+
+Matriz 32 x 32 - 0.005 ms | GFLOPS = 11.916
+Matriz 64 x 64 - 0.028 ms | GFLOPS = 18.461
+Matriz 128 x 128 - 0.333 ms | GFLOPS = 12.614
+Matriz 256 x 256 - 3.590 ms | GFLOPS = 9.347
+Matriz 512 x 512 - 36.998 ms | GFLOPS = 7.255
+Matriz 1024 x 1024 - 444.993 ms | GFLOPS = 4.826
+Matriz 2048 x 2048 - 5.022 s | GFLOPS = 3.421
+Matriz 4096 x 4096 - 46.050 s | GFLOPS = 2.985
+Matriz 8192 x 8192 - 5 min 32.951 s | GFLOPS = 3.302
+
+UNROLL=4
+
+Matriz 32 x 32 - 0.003 ms | GFLOPS = 21.845
+Matriz 64 x 64 - 0.017 ms | GFLOPS = 29.959
+Matriz 128 x 128 - 0.150 ms | GFLOPS = 27.925
+Matriz 256 x 256 - 1.754 ms | GFLOPS = 19.131
+Matriz 512 x 512 - 23.616 ms | GFLOPS = 11.367
+Matriz 1024 x 1024 - 222.634 ms | GFLOPS = 9.646
+Matriz 2048 x 2048 - 2.065 s | GFLOPS = 8.318
+Matriz 4096 x 4096 - 17.196 s | GFLOPS = 7.993
+Matriz 8192 x 8192 - 2 min 26.231 s | GFLOPS = 7.519
+
+UNROLL=8
+
+Matriz 32 x 32 - 0.002 ms | GFLOPS = 38.551
+Matriz 64 x 64 - 0.010 ms | GFLOPS = 50.902
+Matriz 128 x 128 - 0.198 ms | GFLOPS = 21.173
+Matriz 256 x 256 - 1.449 ms | GFLOPS = 23.163
+Matriz 512 x 512 - 13.321 ms | GFLOPS = 20.151
+Matriz 1024 x 1024 - 126.810 ms | GFLOPS = 16.935
+Matriz 2048 x 2048 - 1.456 s | GFLOPS = 11.800
+Matriz 4096 x 4096 - 12.277 s | GFLOPS = 11.195
+Matriz 8192 x 8192 - 1 min 43.089 s | GFLOPS = 10.666
+
+UNROLL=16
+
+Matriz 64 x 64 - 0.017 ms | GFLOPS = 30.131
+Matriz 128 x 128 - 0.192 ms | GFLOPS = 21.880
+Matriz 256 x 256 - 1.569 ms | GFLOPS = 21.386
+Matriz 512 x 512 - 12.684 ms | GFLOPS = 21.164
+Matriz 1024 x 1024 - 130.419 ms | GFLOPS = 16.466
+Matriz 2048 x 2048 - 1.209 s | GFLOPS = 14.207
+Matriz 4096 x 4096 - 10.299 s | GFLOPS = 13.345
+Matriz 8192 x 8192 - 1 min 29.340 s | GFLOPS = 12.307
+
