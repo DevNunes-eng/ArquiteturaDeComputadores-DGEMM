@@ -1,0 +1,27 @@
+Tempo mediano (matriz 32 x 32, 7 reps): 0.000001900 segundos (0.002 ms)
+BLOCKSIZE = 32 | UNROLL = 4 | Desempenho: 34.493 GFLOPS | Validacao: OK
+
+Tempo mediano (matriz 64 x 64, 7 reps): 0.000015500 segundos (0.015 ms)
+BLOCKSIZE = 32 | UNROLL = 4 | Desempenho: 33.825 GFLOPS | Validacao: OK
+
+Tempo mediano (matriz 128 x 128, 7 reps): 0.000160300 segundos (0.160 ms)
+BLOCKSIZE = 32 | UNROLL = 4 | Desempenho: 26.165 GFLOPS | Validacao: OK
+
+Tempo mediano (matriz 256 x 256, 7 reps): 0.002181200 segundos (2.181 ms)
+BLOCKSIZE = 32 | UNROLL = 4 | Desempenho: 15.383 GFLOPS | Validacao: OK
+
+Tempo mediano (matriz 512 x 512, 7 reps): 0.025929500 segundos (25.930 ms)
+BLOCKSIZE = 32 | UNROLL = 4 | Desempenho: 10.353 GFLOPS | Validacao: OK
+
+Tempo mediano (matriz 1024 x 1024, 7 reps): 0.210623100 segundos (210.623 ms)
+BLOCKSIZE = 32 | UNROLL = 4 | Desempenho: 10.196 GFLOPS | Validacao: OK
+
+Tempo mediano (matriz 2048 x 2048, 7 reps): 1.745060800 segundos (1745.061 ms)
+BLOCKSIZE = 32 | UNROLL = 4 | Desempenho: 9.845 GFLOPS | Validacao: OK
+
+Tempo mediano (matriz 4096 x 4096, 7 reps): 13.815691600 segundos (13815.692 ms)
+BLOCKSIZE = 32 | UNROLL = 4 | Desempenho: 9.948 GFLOPS | Validacao: OK
+
+Tempo mediano (matriz 8192 x 8192, 7 reps): 130.344087000 segundos (130344.087 ms)
+BLOCKSIZE = 32 | UNROLL = 4 | Desempenho: 8.435 GFLOPS | Validacao: OK
+

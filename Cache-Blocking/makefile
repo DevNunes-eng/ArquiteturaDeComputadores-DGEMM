@@ -13,12 +13,13 @@ CPPFLAGS = -DUNROLL=$(UNROLL) -DBLOCKSIZE=$(BLOCKSIZE)
 
 all: $(TARGET)
 
-$(TARGET): $(OBJS)$(CC) $(CFLAGS) -o$@ $^$(LDFLAGS)
+$(TARGET): $(OBJS)
+	$(CC) $(CFLAGS) -o $@ $^ $(LDFLAGS)
 
 %.o: %.c
-	$(CC) $(CPPFLAGS)$(CFLAGS) -c $< -o$@
+	$(CC) $(CPPFLAGS) $(CFLAGS) -c $< -o $@
 
 clean:
-	rm -f $(OBJS)$(TARGET)
+	rm -f $(OBJS) $(TARGET)
 
 .PHONY: all clean
