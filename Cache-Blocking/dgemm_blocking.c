@@ -4,15 +4,6 @@
 #include <string.h>
 #include <time.h>
 #include <x86intrin.h>
-
-/*
- * Fase 5 - Otimizacao de Memoria (Cache Blocking / Tiling)
- * Baseado na Secao 5.15 (Figura 5.48) de Patterson & Hennessy,
- * estendendo a implementacao AVX2 + Loop Unrolling da Fase 4.
- *
- * O Makefile define UNROLL e BLOCKSIZE; valores padrao (4 e 32)
- * sao usados caso o arquivo seja compilado diretamente.
- */
 #ifndef UNROLL
 #define UNROLL 4
 #endif
